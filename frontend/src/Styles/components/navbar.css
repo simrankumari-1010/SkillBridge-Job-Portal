@@ -1,0 +1,224 @@
+/* =========================
+   NAVBAR
+========================= */
+.custom-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 56px 14px 24px;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  box-shadow: none;
+}
+
+/* =========================
+   LOGO
+========================= */
+.premium-logo {
+  display: inline-flex;
+  align-items: center;
+  font-size: 2.0rem !important;
+  font-weight: 900;
+  letter-spacing: -1px;
+  text-decoration: none;
+  line-height: 1;
+  white-space: nowrap;
+
+   width: auto !important;
+  max-width: none !important;
+  min-width: max-content;
+
+  overflow: visible !important;
+  flex-shrink: 0;
+}
+
+.premium-logo:hover {
+  opacity: 0.8;
+  transform: none;
+}
+
+/* Logo split coloring: "Skill" red, "Bridge" navy/black */
+.logo-skill {
+  color: #ef4444;
+}
+
+.logo-bridge {
+  color: #0d1117 ;
+}
+
+
+/* Remove weird border if logo image exists */
+.premium-logo img {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* =========================
+   BUTTONS CONTAINER
+========================= */
+.nav-buttons {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+/* =========================
+   NAV BUTTON BASE
+========================= */
+.login-btn,
+.dashboard-btn,
+.signup-btn,
+.logout-btn {
+  text-decoration: none;
+  border-radius: 10px;
+  padding: 10px 22px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  font-family: inherit;
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+  cursor: pointer;
+}
+
+/* =========================
+   LIGHT BUTTONS
+========================= */
+.login-btn,
+.dashboard-btn {
+  border: 1.5px solid #e5e7eb;
+  background: #ffffff;
+  color: #0d1117;
+}
+
+.login-btn:hover,
+.dashboard-btn:hover {
+  border-color: #0d1117;
+  background: #f6f5f1;
+  transform: none;
+  box-shadow: none;
+}
+
+/* =========================
+   DARK / PRIMARY BUTTONS
+========================= */
+.signup-btn,
+.logout-btn {
+  border: none;
+  background: #ef4444;
+  color: #ffffff;
+  box-shadow: none;
+}
+
+.signup-btn:hover,
+.logout-btn:hover {
+  background: #dc2626;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(239, 68, 68, 0.25);
+}
+
+/* =========================
+   ACTIVE BUTTON
+========================= */
+.active-nav {
+  border: 1.5px solid #0d1117 !important;
+  background: #f6f5f1;
+  color: #0d1117;
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+@media (max-width: 900px) {
+  .custom-navbar {
+    padding: 14px 20px;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+  }
+
+  .premium-logo {
+    font-size: 1.4rem !important;
+  }
+
+  .nav-buttons {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .login-btn,
+  .signup-btn,
+  .dashboard-btn,
+  .logout-btn {
+    padding: 9px 16px;
+    font-size: 13px;
+  }
+}
+
+/* =========================
+   HOME PAGE: dark navbar override
+========================= */
+.custom-navbar.navbar-dark {
+  background: #0d1117;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: none;
+}
+
+.custom-navbar.navbar-dark .login-btn,
+.custom-navbar.navbar-dark .dashboard-btn {
+  background: transparent;
+  border: 1.5px solid rgba(255, 255, 255, 0.18);
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.custom-navbar.navbar-dark .login-btn:hover,
+.custom-navbar.navbar-dark .dashboard-btn:hover {
+  border-color: rgba(255, 255, 255, 0.5);
+  background: rgba(255, 255, 255, 0.06);
+  color: #ffffff;
+}
+
+.custom-navbar.navbar-dark .signup-btn,
+.custom-navbar.navbar-dark .logout-btn {
+  background: #ef4444;
+}
+
+.custom-navbar.navbar-dark .signup-btn:hover,
+.custom-navbar.navbar-dark .logout-btn:hover {
+  background: #dc2626;
+  box-shadow: 0 4px 14px rgba(239, 68, 68, 0.35);
+}
+
+.custom-navbar.navbar-dark .active-nav {
+  border: 1.5px solid rgba(255, 255, 255, 0.4) !important;
+  background: rgba(255, 255, 255, 0.06);
+  color: #ffffff;
+}
+
+/* ========================================
+   HOME PAGE LOGO COLORS
+======================================== */
+
+.custom-navbar.navbar-dark .logo-skill {
+  color: #ef4444;
+}
+
+.custom-navbar.navbar-dark .logo-bridge {
+  color: #ffffff;
+}
+
+/* ========================================
+   OTHER PAGES LOGO COLORS
+======================================== */
+
+.custom-navbar:not(.navbar-dark) .logo-skill {
+  color: #ef4444;
+}
+
+.custom-navbar:not(.navbar-dark) .logo-bridge {
+  color: #0d1117;
+}
